@@ -1,0 +1,19 @@
+.click-button {
+  background-color: #4CAF50; /* Green background */
+  color: white; /* White text */
+  padding: 10px 20px; /* Padding */
+  border: none; /* No border */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor on hover */
+  font-size: 16px; /* Font size */
+}
+
+.click-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+.message {
+  margin-top: 10px; /* Space above message */
+  font-size: 18px; /* Larger font */
+  color: #333; /* Dark gray color */
+}
